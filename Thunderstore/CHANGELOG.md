@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.8
+
+- Rebuilt against Valheim 1.0.20. Every Harmony patch target still resolves in this build, and nothing else changed.
+
 ## 1.6.7
 
 - Rebuilt against Valheim 1.0.17. Every Harmony patch target still resolves in this build, and nothing else changed.
