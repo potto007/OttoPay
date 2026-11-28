@@ -2,7 +2,7 @@
 
 ![OttoPay. Your gold, always with you.](https://raw.githubusercontent.com/potto007/OttoPay/main/docs/images/ottopay-title.png)
 
-**Version 1.6.9**, built and Harmony-checked against Valheim 1.0.21.
+**Version 1.6.10**, built and Harmony-checked against Valheim 1.0.31.
 
 A bank balance for your coins, run by the merchants of Valheim.
 
